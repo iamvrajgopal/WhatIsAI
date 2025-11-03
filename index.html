@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Education Hub: Resources for Middle & Secondary School</title>
+    <!-- Load Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font family and define a custom color scheme -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        :root {
+            --color-primary: #1e3a8a; /* Dark Blue */
+            --color-secondary: #3b82f6; /* Medium Blue */
+            --color-accent: #fcd34d; /* Yellow/Gold Accent */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light Gray/Blue background */
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-xl sticky top-0 z-50 border-t-4 border-blue-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-blue-800 tracking-tight">
+                AI Education Resource Hub
+            </h1>
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-6">
+                <a href="#presentation" class="text-gray-600 hover:text-blue-700 font-medium transition duration-300">Presentation</a>
+                <a href="#videos" class="text-gray-600 hover:text-blue-700 font-medium transition duration-300">Videos</a>
+                <a href="#assessment" class="text-gray-600 hover:text-blue-700 font-medium transition duration-300">Assessment</a>
+                <a href="#deep-dive" class="text-gray-600 hover:text-blue-700 font-medium transition duration-300">Deep Dive</a>
+            </nav>
+            <!-- Mobile Menu Placeholder -->
+            <button class="md:hidden p-2 text-gray-600 hover:text-blue-700 rounded-lg">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center mb-16 p-10 bg-blue-50 rounded-2xl shadow-2xl border-b-4 border-blue-500">
+            <p class="text-sm font-semibold uppercase text-blue-600 mb-2 tracking-widest">
+                Middle & Secondary School Curriculum
+            </p>
+            <h2 class="text-5xl font-extrabold text-gray-900 mb-4 leading-tight">
+                Teaching "What is Artificial Intelligence?"
+            </h2>
+            <p class="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
+                A curated hub of professional, ready-to-use resources for educators to introduce AI, Machine Learning, and Data Concepts in the classroom.
+            </p>
+            
+            <!-- Primary Call to Action -->
+            <a href="#presentation" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-full shadow-lg text-white bg-blue-700 hover:bg-blue-800 transition duration-300 transform hover:scale-[1.02]">
+                Start with the Presentation
+                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3.25M7 11h10a5 5 0 015 5v3a2 2 0 01-2 2H4a2 2 0 01-2-2v-3a5 5 0 015-5z"></path></svg>
+            </a>
+        </section>
+
+        <!-- Resource Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- 1. Presentation Link -->
+            <section id="presentation" class="col-span-full md:col-span-1">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-500 h-full">
+                    <div class="flex items-center mb-4">
+                        <!-- Presentation Icon -->
+                        <svg class="w-8 h-8 text-blue-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        <h3 class="text-2xl font-bold text-gray-800">Core Presentation</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        A full-length presentation on the fundamentals of Artificial Intelligence, generated in Gamma.
+                    </p>
+                    <a href="https://gamma.app/docs/What-is-Artificial-Intelligence-6no87prsp4a9rel" target="_blank" class="w-full inline-flex items-center justify-center px-4 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-blue-600 hover:bg-blue-700 transition duration-300">
+                        View "What is AI?" Presentation
+                    </a>
+                </div>
+            </section>
+
+            <!-- 2. Student Assessment Quiz Link -->
+            <section id="assessment" class="col-span-full md:col-span-1">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-yellow-500 h-full">
+                    <div class="flex items-center mb-4">
+                        <!-- Quiz Icon -->
+                        <svg class="w-8 h-8 text-yellow-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                        <h3 class="text-2xl font-bold text-gray-800">Student Assessment</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        A document with questions to check students' understanding of the core topic, presented in a clean, readable format.
+                    </p>
+                    <a href="https://docs.google.com/document/d/1vX8cxq6ZIZYZlbMJtcjvGGnZRJXVNyJILliuuk4N2Is/edit?usp=sharing" target="_blank" class="w-full inline-flex items-center justify-center px-4 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-yellow-600 hover:bg-yellow-700 transition duration-300">
+                        Open Quiz/Worksheet
+                    </a>
+                </div>
+            </section>
+
+            <!-- 3. Related Deep Dive Topics -->
+            <section id="deep-dive" class="col-span-full lg:col-span-1">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-indigo-500 h-full">
+                    <div class="flex items-center mb-4">
+                        <!-- Data Ethics Icon -->
+                        <svg class="w-8 h-8 text-indigo-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 14v6m-3-3h6M6 10h2a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v2a2 2 0 002 2z"></path></svg>
+                        <h3 class="2xl font-bold text-gray-800">Deep Dive: Data</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        Essential supplementary topics that are crucial for a foundational understanding of AI systems.
+                    </p>
+                    <div class="space-y-3">
+                        <a href="https://www.canva.com/design/DAG3gqFeK6Q/duPLlSB-s5SIawiocVfwpw/edit?utm_content=DAG3gqFeK6Q&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="block text-blue-600 hover:text-blue-800 bg-gray-50 p-3 rounded-lg flex items-center justify-between transition duration-150">
+                            Understanding Dirty Data
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                        <a href="https://www.canva.com/design/DAG3g-Pm-Zg/644k0yaHqNCPBDS1Ke69tg/edit?utm_content=DAG3g-Pm-Zg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="block text-blue-600 hover:text-blue-800 bg-gray-50 p-3 rounded-lg flex items-center justify-between transition duration-150">
+                            Understanding Data Ethics
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 4. Explainer Videos Section -->
+        <section id="videos" class="mt-16 pt-8 border-t border-gray-200">
+            <h3 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                <svg class="w-7 h-7 text-red-600 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.615 3.19c-.646-.64-1.464-.962-2.39-.962H6.775c-.926 0-1.744.322-2.39.962C3.744 3.83 3.42 4.648 3.42 5.575v12.85c0 .927.324 1.745.965 2.39.646.64 1.464.962 2.39.962h10.45c.926 0 1.744-.322 2.39-.962.64-.645.962-1.463.962-2.39V5.575c0-.927-.322-1.745-.962-2.39zM12 16.5V7.5l5.5 4.5L12 16.5z"></path></svg>
+                Explainer Videos (YouTube)
+            </h3>
+            <p class="text-lg text-gray-600 mb-8">
+                Visual resources to support your lecture and clarify core concepts like AI, Machine Learning, and Neural Networks.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Video 1: What is Artificial Intelligence? (Confirmed Title) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:shadow-xl transition duration-300">
+                    <a href="https://youtu.be/ttIOdAdQaUE" target="_blank" class="block">
+                        <img src="https://placehold.co/600x338/EF4444/FFFFFF?text=Video+1+Placeholder" onerror="this.onerror=null; this.src='https://placehold.co/600x338/EF4444/FFFFFF?text=Video+1+Placeholder';" alt="YouTube Video Thumbnail Placeholder" class="w-full h-auto object-cover">
+                    </a>
+                    <div class="p-4">
+                        <p class="text-lg font-semibold text-gray-800 mb-2">What is Artificial Intelligence?</p>
+                        <a href="https://youtu.be/ttIOdAdQaUE" target="_blank" class="text-sm text-red-600 hover:text-red-800 font-medium flex items-center">
+                            Watch Video on YouTube
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Video 2: What is Machine Learning? (Confirmed Title) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:shadow-xl transition duration-300">
+                    <a href="https://youtu.be/f_uwKZIAeM0" target="_blank" class="block">
+                        <img src="https://placehold.co/600x338/EF4444/FFFFFF?text=Video+2+Placeholder" onerror="this.onerror=null; this.src='https://placehold.co/600x338/EF4444/FFFFFF?text=Video+2+Placeholder';" alt="YouTube Video Thumbnail Placeholder" class="w-full h-auto object-cover">
+                    </a>
+                    <div class="p-4">
+                        <p class="text-lg font-semibold text-gray-800 mb-2">What is Machine Learning?</p>
+                        <a href="https://youtu.be/f_uwKZIAeM0" target="_blank" class="text-sm text-red-600 hover:text-red-800 font-medium flex items-center">
+                            Watch Video on YouTube
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Video 3: Explaining Neural Networks (Original Descriptive Title Kept) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:shadow-xl transition duration-300">
+                    <a href="https://youtu.be/6yDr7CWLJ8c" target="_blank" class="block">
+                        <img src="https://placehold.co/600x338/EF4444/FFFFFF?text=Video+3+Placeholder" onerror="this.onerror=null; this.src='https://placehold.co/600x338/EF4444/FFFFFF?text=Video+3+Placeholder';" alt="YouTube Video Thumbnail Placeholder" class="w-full h-auto object-cover">
+                    </a>
+                    <div class="p-4">
+                        <p class="text-lg font-semibold text-gray-800 mb-2">Explaining Neural Networks</p>
+                        <a href="https://youtu.be/6yDr7CWLJ8c" target="_blank" class="text-sm text-red-600 hover:text-red-800 font-medium flex items-center">
+                            Watch Video on YouTube
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white p-6 mt-12">
+        <div class="max-w-6xl mx-auto text-center text-sm">
+            <p>&copy; 2025 AI Education Hub. All Resources for Educational Use developed by rajgopal v.</p>
+            <p class="mt-1 text-gray-400">Website designed for easy deployment on platforms like GitHub Pages.</p>
+        </div>
+    </footer>
+</body>
+</html>
